@@ -1,0 +1,20 @@
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\bin\Debug\net8.0-windows\IP Helper.exe
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\bin\Debug\net8.0-windows\IP Helper.deps.json
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\bin\Debug\net8.0-windows\IP Helper.runtimeconfig.json
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\bin\Debug\net8.0-windows\IP Helper.dll
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\bin\Debug\net8.0-windows\IP Helper.pdb
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\IP Helper_MarkupCompile.cache
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\IP Helper_MarkupCompile.lref
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\IP Helper.g.resources
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\IP Helper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\IP Helper.AssemblyInfoInputs.cache
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\IP Helper.AssemblyInfo.cs
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\IP Helper.csproj.CoreCompileInputs.cache
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\IP Helper.dll
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\refint\IP Helper.dll
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\IP Helper.pdb
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\IP Helper.genruntimeconfig.cache
+C:\Users\Mathijs Slabbinck\Documents\HOWEST\semester2\AITS\ip helper\IP Helper\IP Helper\obj\Debug\net8.0-windows\ref\IP Helper.dll

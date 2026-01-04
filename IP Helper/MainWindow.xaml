@@ -1,0 +1,71 @@
+﻿<Window x:Class="IP_Helper.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:IP_Helper"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid RenderTransformOrigin="0.446,0.505">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="25*"/>
+            <ColumnDefinition Width="75*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="35*"/>
+            <RowDefinition Height="30*"/>
+            <RowDefinition Height="35*"/>
+        </Grid.RowDefinitions>
+        <!--#region user input -->
+        <!--#region IP input-->
+        <Border Grid.Row="0" Grid.Column="0" BorderBrush="Black" BorderThickness="0, 0, 1, 0" Margin="0"/>
+        <Label Grid.Row="0" Content="Enter IPv4 or IPv6 address here:" VerticalAlignment="Top" HorizontalAlignment="Center" Margin="0,10,0,0" Width="180"/>
+        <TextBox x:Name="txbIpInfo" HorizontalAlignment="Center" TextWrapping="Wrap" VerticalAlignment="Top" Width="166" Height="20" Margin="0,36,0,0"/>
+        <TextBox x:Name="txbIpPrefix" HorizontalAlignment="Center" TextWrapping="Wrap" VerticalAlignment="Top" Width="166" Height="20" Margin="0,84,0,0"/>
+        <Button Name="btnIpInfo" Grid.Row="0" Content="submit" HorizontalAlignment="Center" Margin="0,110,0,0" VerticalAlignment="Top" Height="29" Width="128" Click="BtnIpInfo_Click"/>
+        <!--#endregion-->
+        <!--#region CIDR input-->
+        <Border Grid.Row="1" Grid.Column="0" BorderBrush="Black" BorderThickness="0, 1, 1, 1" Margin="0"/>
+        <Label Grid.Row="1" Grid.Column="0" Content="Enter CIDR notation here:" VerticalAlignment="Top" HorizontalAlignment="Center" Margin="0,34,0,0" Width="145"/>
+        <TextBox Name="txbCIDRInfo" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Center" TextWrapping="Wrap" VerticalAlignment="Center" Width="166" Height="20"/>
+        <Button Name="btnCIDRInfo" Grid.Row="1" Grid.Column="0" Content="submit" HorizontalAlignment="Center" Margin="0 20" VerticalAlignment="Bottom" Height="29" Width="128" Click="BtnCIDRInfo_Click"/>
+        <!--#endregion-->
+        <!-- #region IP address info -->
+        <Border Grid.Row="0" Grid.Column="2" BorderBrush="Black" BorderThickness="0, 0, 0, 0" Margin="0"/>
+        <Label Grid.Column="1" Content="Is valid IP:" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" Width="130"/>
+        <Label Name="lblIsValidIp" Grid.Column="1" Content="???" HorizontalAlignment="Left" Height="26" Margin="190,13,0,0" VerticalAlignment="Top" Width="160"/>
+        <Label Grid.Column="1" Content="IP Type:" HorizontalAlignment="Left" Margin="10,31,0,0" VerticalAlignment="Top" Width="130"/>
+        <Label x:Name="lblIPType" Grid.Column="1" Content="???" HorizontalAlignment="Left" Height="26" Margin="190,33,0,0" VerticalAlignment="Top" Width="160"/>
+        <Label Grid.Column="1" Content="Is valid subnetmask:" HorizontalAlignment="Left" Margin="10,53,0,0" VerticalAlignment="Top" Width="130"/>
+        <Label Name="lblIsValidSubnetMask" Grid.Column="1" Content="???" HorizontalAlignment="Left" Height="26" Margin="190,53,0,0" VerticalAlignment="Top" Width="160" RenderTransformOrigin="0.558,1.524"/>
+        <Label Grid.Column="1" Content="CIDR notation (IPv4):" HorizontalAlignment="Left" Margin="10,74,0,0" VerticalAlignment="Top" Width="130"/>
+        <Label Name="lblCIDRNotation" Grid.Column="1" Content="???" HorizontalAlignment="Left" Height="26" Margin="190,76,0,0" VerticalAlignment="Top" Width="160"/>
+        <Label Grid.Column="1" Content="Short/long notation (IPv6):" HorizontalAlignment="Left" Margin="10,97,0,0" VerticalAlignment="Top" Width="161"/>
+        <TextBox x:Name="lblShortIPv6" Grid.Column="1" Text="???" IsReadOnly="true" BorderThickness="0,0,0,0" IsReadOnlyCaretVisible="True" FontSize="12"  HorizontalAlignment="Left" Height="26" Margin="192,100,0,0" VerticalAlignment="Top" Width="160"/>
+        <Label Grid.Column="1" Content="Node ID:" HorizontalAlignment="Left" Margin="9,117,0,0" VerticalAlignment="Top" Width="130"/>
+        <TextBox x:Name="lblNodeId" Grid.Column="1" Text="???" IsReadOnly="true" BorderThickness="0,0,0,0" IsReadOnlyCaretVisible="True" FontSize="12"  HorizontalAlignment="Left" Height="26" Margin="192,121,0,0" VerticalAlignment="Top" Width="160"/>
+        <!--#endregion-->
+        <!-- #region IPv4Notation (from cidr) output -->
+        <Border Grid.Row="1" Grid.Column="2" BorderBrush="Black" BorderThickness="0, 1, 0, 1" Margin="0"/>
+        <Label Grid.Column="1" Content="IPv4 Notation:" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" Width="125" Grid.Row="1"/>
+        <TextBox Name="lblMaskNotation" Grid.Column="1" Text="???" IsReadOnly="True" FontSize="12" BorderThickness="0,0,0,0" IsReadOnlyCaretVisible="True" HorizontalAlignment="Left" Height="26" Margin="141,14,0,0" VerticalAlignment="Top" Width="101" Grid.Row="1"/>
+        <!-- #endRegion -->
+        <!--#region Same network input-->
+        <Border Grid.Row="2" Grid.Column="0" BorderBrush="Black" BorderThickness="0, 0, 1, 0" Margin="0"/>
+        <Label Content="IP Adress 1 (IPv4):" HorizontalAlignment="Left" Grid.Row="2" Grid.Column="0" VerticalAlignment="Top" Width="173" Margin="0,1,0,0"/>
+        <TextBox x:Name="txbIPv4Adress1" Grid.Row="2" HorizontalAlignment="Left" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" Height="16" Margin="2,22,0,0"/>
+        <Label Content="Subnet DD1:" HorizontalAlignment="Left" Margin="0,108,0,0" Grid.Row="2" VerticalAlignment="Top" Width="77"/>
+        <TextBox x:Name="txbSubnetCidr1" Grid.Row="2" HorizontalAlignment="Left" TextWrapping="Wrap" VerticalAlignment="Top" Width="50" Height="16" Margin="3,60,0,0"/>
+        <Label Content="IP Adress 1 (IPv4):" HorizontalAlignment="Left" Grid.Row="2" VerticalAlignment="Top" Width="172" Margin="0,73,0,0"/>
+        <TextBox x:Name="txbIPv4Adress2" Grid.Row="2" HorizontalAlignment="Left" TextWrapping="Wrap" VerticalAlignment="Top" Width="150" Height="16" Margin="2,95,0,0"/>
+        <Label Content="Subnet DD1:" HorizontalAlignment="Left" Margin="-2,37,0,0" Grid.Row="2" VerticalAlignment="Top" Width="173"/>
+        <TextBox x:Name="txbSubnetCidr2" Grid.Row="2" HorizontalAlignment="Left" TextWrapping="Wrap" VerticalAlignment="Top" Width="50" Height="16" Margin="3,132,0,0"/>
+        <Button Name="btnSameAddress" Content="submit" HorizontalAlignment="Left" Margin="122,130,0,0" Grid.Row="2" VerticalAlignment="Top" Width="61" Click="BtnSameAddress_Click"/>
+        <!-- #endRegion -->
+        <!-- #region Same logical network output -->
+        <Label Grid.Column="1" Content="Same logical network:" HorizontalAlignment="Left" Margin="10,5,0,0" VerticalAlignment="Top" Width="125" Grid.Row="2"/>
+        <Label x:Name="lblSameLogicalNetwork" Grid.Column="1" Content="???" HorizontalAlignment="Left" Height="26" Margin="140,5,0,0" VerticalAlignment="Top" Width="101" Grid.Row="2"/>
+        <Label Grid.Row="0" Content="Enter IPv6 Prefix here (for node ID):" VerticalAlignment="Top" HorizontalAlignment="Center" Margin="0,58,0,0" Width="200"/>
+        <!-- #endRegion -->
+    </Grid>
+</Window>

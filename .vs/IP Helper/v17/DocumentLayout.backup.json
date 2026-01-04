@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{749FC1AF-FD40-4CFB-B87B-88D1BE06BB1F}|IPHelper.Core\\IPHelper.Core.csproj|c:\\users\\mathijs slabbinck\\documents\\howest\\semester2\\aits\\ip helper\\ip helper\\iphelper.core\\classes\\iphelperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{749FC1AF-FD40-4CFB-B87B-88D1BE06BB1F}|IPHelper.Core\\IPHelper.Core.csproj|solutionrelative:iphelper.core\\classes\\iphelperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C48F654-ADEF-48ED-A99B-08B5B176D816}|IP Helper\\IPHelper.csproj|c:\\users\\mathijs slabbinck\\documents\\howest\\semester2\\aits\\ip helper\\ip helper\\ip helper\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C48F654-ADEF-48ED-A99B-08B5B176D816}|IP Helper\\IPHelper.csproj|solutionrelative:ip helper\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{749FC1AF-FD40-4CFB-B87B-88D1BE06BB1F}|IPHelper.Core\\IPHelper.Core.csproj|c:\\users\\mathijs slabbinck\\documents\\howest\\semester2\\aits\\ip helper\\ip helper\\iphelper.core\\enums\\iptypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{749FC1AF-FD40-4CFB-B87B-88D1BE06BB1F}|IPHelper.Core\\IPHelper.Core.csproj|solutionrelative:iphelper.core\\enums\\iptypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C48F654-ADEF-48ED-A99B-08B5B176D816}|IP Helper\\IPHelper.csproj|c:\\users\\mathijs slabbinck\\documents\\howest\\semester2\\aits\\ip helper\\ip helper\\ip helper\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9C48F654-ADEF-48ED-A99B-08B5B176D816}|IP Helper\\IPHelper.csproj|solutionrelative:ip helper\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{749FC1AF-FD40-4CFB-B87B-88D1BE06BB1F}|IPHelper.Core\\IPHelper.Core.csproj|c:\\users\\mathijs slabbinck\\documents\\howest\\semester2\\aits\\ip helper\\ip helper\\iphelper.core\\classes\\ipv6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{749FC1AF-FD40-4CFB-B87B-88D1BE06BB1F}|IPHelper.Core\\IPHelper.Core.csproj|solutionrelative:iphelper.core\\classes\\ipv6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{749FC1AF-FD40-4CFB-B87B-88D1BE06BB1F}|IPHelper.Core\\IPHelper.Core.csproj|c:\\users\\mathijs slabbinck\\documents\\howest\\semester2\\aits\\ip helper\\ip helper\\iphelper.core\\classes\\ipv4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{749FC1AF-FD40-4CFB-B87B-88D1BE06BB1F}|IPHelper.Core\\IPHelper.Core.csproj|solutionrelative:iphelper.core\\classes\\ipv4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{749FC1AF-FD40-4CFB-B87B-88D1BE06BB1F}|IPHelper.Core\\IPHelper.Core.csproj|c:\\users\\mathijs slabbinck\\documents\\howest\\semester2\\aits\\ip helper\\ip helper\\iphelper.core\\iphelper.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{749FC1AF-FD40-4CFB-B87B-88D1BE06BB1F}|IPHelper.Core\\IPHelper.Core.csproj|solutionrelative:iphelper.core\\iphelper.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{749FC1AF-FD40-4CFB-B87B-88D1BE06BB1F}|IPHelper.Core\\IPHelper.Core.csproj|c:\\users\\mathijs slabbinck\\documents\\howest\\semester2\\aits\\ip helper\\ip helper\\iphelper.core\\interfaces\\ip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{749FC1AF-FD40-4CFB-B87B-88D1BE06BB1F}|IPHelper.Core\\IPHelper.Core.csproj|solutionrelative:iphelper.core\\interfaces\\ip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C48F654-ADEF-48ED-A99B-08B5B176D816}|IP Helper\\IPHelper.csproj|c:\\users\\mathijs slabbinck\\documents\\howest\\semester2\\aits\\ip helper\\ip helper\\ip helper\\iphelper.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C48F654-ADEF-48ED-A99B-08B5B176D816}|IP Helper\\IPHelper.csproj|solutionrelative:ip helper\\iphelper.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C48F654-ADEF-48ED-A99B-08B5B176D816}|IP Helper\\IPHelper.csproj|c:\\users\\mathijs slabbinck\\documents\\howest\\semester2\\aits\\ip helper\\ip helper\\ip helper\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C48F654-ADEF-48ED-A99B-08B5B176D816}|IP Helper\\IPHelper.csproj|solutionrelative:ip helper\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IP Helper\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "IP Helper\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IP Helper\\MainWindow.xaml.cs",
+              "RelativeToolTip": "IP Helper\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAADgv00AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:33:21.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IP Helper\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "IP Helper\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IP Helper\\MainWindow.xaml",
+              "RelativeToolTip": "IP Helper\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-04T12:33:22.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IPHelperService.cs",
+              "DocumentMoniker": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IPHelper.Core\\Classes\\IPHelperService.cs",
+              "RelativeDocumentMoniker": "IPHelper.Core\\Classes\\IPHelperService.cs",
+              "ToolTip": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IPHelper.Core\\Classes\\IPHelperService.cs",
+              "RelativeToolTip": "IPHelper.Core\\Classes\\IPHelperService.cs",
+              "ViewState": "AgIAAAIBAAAAAAAAAAA3wB8BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T13:19:29.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IP Helper\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "IP Helper\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IP Helper\\AssemblyInfo.cs",
+              "RelativeToolTip": "IP Helper\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T13:10:54.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPv6.cs",
+              "DocumentMoniker": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IPHelper.Core\\Classes\\IPv6.cs",
+              "RelativeDocumentMoniker": "IPHelper.Core\\Classes\\IPv6.cs",
+              "ToolTip": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IPHelper.Core\\Classes\\IPv6.cs",
+              "RelativeToolTip": "IPHelper.Core\\Classes\\IPv6.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T13:15:20.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPTypes.cs",
+              "DocumentMoniker": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IPHelper.Core\\Enums\\IPTypes.cs",
+              "RelativeDocumentMoniker": "IPHelper.Core\\Enums\\IPTypes.cs",
+              "ToolTip": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IPHelper.Core\\Enums\\IPTypes.cs",
+              "RelativeToolTip": "IPHelper.Core\\Enums\\IPTypes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T13:23:54.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPv4.cs",
+              "DocumentMoniker": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IPHelper.Core\\Classes\\IPv4.cs",
+              "RelativeDocumentMoniker": "IPHelper.Core\\Classes\\IPv4.cs",
+              "ToolTip": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IPHelper.Core\\Classes\\IPv4.cs",
+              "RelativeToolTip": "IPHelper.Core\\Classes\\IPv4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T13:12:14.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IP.cs",
+              "DocumentMoniker": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IPHelper.Core\\Interfaces\\IP.cs",
+              "RelativeDocumentMoniker": "IPHelper.Core\\Interfaces\\IP.cs",
+              "ToolTip": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IPHelper.Core\\Interfaces\\IP.cs",
+              "RelativeToolTip": "IPHelper.Core\\Interfaces\\IP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T13:20:07.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IPHelper.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IPHelper.Core\\IPHelper.Core.csproj",
+              "RelativeDocumentMoniker": "IPHelper.Core\\IPHelper.Core.csproj",
+              "ToolTip": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IPHelper.Core\\IPHelper.Core.csproj",
+              "RelativeToolTip": "IPHelper.Core\\IPHelper.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-04T13:11:54.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IPHelper.csproj",
+              "DocumentMoniker": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IP Helper\\IPHelper.csproj",
+              "RelativeDocumentMoniker": "IP Helper\\IPHelper.csproj",
+              "ToolTip": "C:\\Users\\Mathijs Slabbinck\\Documents\\HOWEST\\semester2\\AITS\\ip helper\\IP Helper\\IP Helper\\IPHelper.csproj",
+              "RelativeToolTip": "IP Helper\\IPHelper.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-04T13:16:47.404Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
